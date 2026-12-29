@@ -23,6 +23,7 @@
 
 |  |  |
 | :-- | :-- |
+| 🤖 **最新项目** | [**土豆姐（poteto）的 PStack Skills 中文版**](https://github.com/TimRChen/pstack-skills-zh) — 60 个 Skill 中文用途详解、调用示例与原版配套源码（非官方中文整理） |
 | 🎮 **Modding** | [**TABCheats**](https://github.com/TimRChen/TABCheats) — in-game cheat/utility mod for *They Are Billions*, built on **TABModLoader + Harmony**, coexists with TABHelper · maintaining the [**TABModLoader**](https://github.com/TimRChen/TABModLoader) fork |
 | 🌏 **Localization** | [**dust-front-rts-zh**](https://github.com/TimRChen/dust-front-rts-zh) — unofficial Simplified Chinese localization for *Dust Front RTS* Demo (Steam 4776100) |
 | 🧰 **Tooling** | [**pic-2-txt**](https://github.com/TimRChen/pic-2-txt) batch OCR · [**flowchart-vue**](https://github.com/TimRChen/flowchart-vue) tiny SVG flowchart · [**batch-qr-gen**](https://github.com/TimRChen/batch-qr-gen) |
